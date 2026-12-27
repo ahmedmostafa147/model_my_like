@@ -10,11 +10,11 @@
 Python · FastAPI · scikit-learn · pandas
 
 ## Run it
-Open `May You Like.ipynb`, or run `may you like.py`:
+Open `recommender.ipynb`, or run `main.py`:
 
 ```bash
 pip install -r requirements.txt
-python "may you like.py"
+python main.py
 ```
 
 ## The full project
