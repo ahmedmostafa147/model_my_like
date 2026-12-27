@@ -12,7 +12,7 @@ app = FastAPI()
 selected_columns = ['Title', 'Tag', 'Review', 'Comment', 'Country', 'Price', 'Rating', 'tags', 'img_link']
 
 # Ensure the CSV file contains the 'img_link' column, or add it if missing
-df = pd.read_csv("https://raw.githubusercontent.com/ahmedmostafa147/BackEnd/main/final_data.csv")
+df = pd.read_csv("https://raw.githubusercontent.com/ahmedmostafa147/arab-tourism-dataset/main/final_data.csv")
 for col in selected_columns:
     if col not in df.columns:
         df[col] = None
